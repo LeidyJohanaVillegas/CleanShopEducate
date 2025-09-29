@@ -3,8 +3,8 @@ services:
     image: postgres:16
     environment:
       POSTGRES_DB: cleanshop
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: npi
+      POSTGRES_PASSWORD: 123456
     ports:
       - "5433:5432"
     volumes:
@@ -23,7 +23,7 @@ services:
       # .NET 8+ soporta ASPNETCORE_HTTP_PORTS como alternativa simple.
       ASPNETCORE_HTTP_PORTS: "8080"   # o usa ASPNETCORE_URLS si prefieres
       ASPNETCORE_ENVIRONMENT: "Development"
-      ConnectionStrings__Default: "Host=db;Port=5433;Database=cleanshop;Username=postgres;Password=postgres"
+      ConnectionStrings__Default: "Host=db;Port=5433;Database=cleanshop;Username=npi;Password=123456;Include Error Detail=true"
     ports:
       - "8081:8080"
     depends_on:

@@ -409,4 +409,4 @@ Este proyecto educativo se distribuye bajo la licencia **MIT** (o la que prefier
 - ¿Quieres que el README refleje exactamente tu estructura y scripts del repo? Pásame:
   - El **árbol** de carpetas (`tree -L 3` o captura),
   - Tu `appsettings*.json`,
-  - Los comandos que usas para `migrations` y `run`.
+  - Los comandos que usas para `migrations` y `run`.# CleanShopEducate
